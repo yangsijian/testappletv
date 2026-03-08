@@ -1,0 +1,176 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+
+:root {
+  --bg: #f5f5f7;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --muted: #6e6e73;
+  --blue: #0071e3;
+  --blue-soft: #eaf3ff;
+  --line: rgba(29, 29, 31, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 210mm;
+  height: 297mm;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC",
+    "Hiragino Sans GB", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+body {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.poster {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 16mm 14mm 14mm;
+  background:
+    radial-gradient(circle at top center, rgba(0, 113, 227, 0.1), transparent 30%),
+    linear-gradient(180deg, #fbfbfd 0%, #f5f5f7 100%);
+}
+
+.hero {
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 12pt;
+  color: var(--muted);
+}
+
+.hero h1 {
+  margin: 8mm 0 4mm;
+  font-size: 28pt;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.lead {
+  margin: 0;
+  font-size: 13pt;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.price-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5mm;
+  margin-top: 10mm;
+}
+
+.price-card {
+  padding: 8mm;
+  border-radius: 8mm;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.84);
+}
+
+.price-card p,
+.price-card span {
+  margin: 0;
+  color: var(--muted);
+}
+
+.price-card strong {
+  display: block;
+  margin: 4mm 0 2mm;
+  font-size: 32pt;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+}
+
+.secondary {
+  background: linear-gradient(180deg, #f1f8ff 0%, #ffffff 100%);
+  border-color: rgba(0, 113, 227, 0.14);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3mm;
+  justify-content: center;
+  margin-top: 8mm;
+}
+
+.tags span {
+  padding: 2.6mm 5mm;
+  border-radius: 999px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-size: 11pt;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5mm;
+  margin-top: 8mm;
+}
+
+.info-card,
+.highlight {
+  padding: 7mm;
+  border-radius: 7mm;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.info-card h2,
+.highlight h2 {
+  margin: 0 0 4mm;
+  font-size: 16pt;
+}
+
+.info-card ul {
+  margin: 0;
+  padding-left: 5mm;
+}
+
+.info-card li,
+.highlight p,
+.footer p {
+  font-size: 11.5pt;
+  line-height: 1.65;
+}
+
+.highlight {
+  margin-top: 5mm;
+  text-align: center;
+}
+
+.highlight p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 5mm;
+  margin-top: 6mm;
+  padding-top: 4mm;
+  border-top: 1px solid var(--line);
+}
+
+.footer p {
+  margin: 0;
+  color: var(--muted);
+}
